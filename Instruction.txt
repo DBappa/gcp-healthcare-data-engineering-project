@@ -1,0 +1,24 @@
+Create data sources:
+	1. hospital-a-mysql-source
+	   - patients (incr)
+	   - providers (full)
+	   - encounters (incr)
+	   - transactions (incr)
+	   - departments (full)
+	   
+	2. hospital-b-mysql-source
+	   - patients (incr)
+	   - providers (full)
+	   - encounters (incr)
+	   - transactions (incr)
+	   - departments (full)
+	   
+	3. claims
+	   - monthly basis for each hospital
+	   - in one month
+			- 1 claim.csv for hospital-a
+			- 1 claim.csv for hospital-b
+			
+	4. cpt_codes
+		- constant or standard codes for diagnostic
+		- csv file
