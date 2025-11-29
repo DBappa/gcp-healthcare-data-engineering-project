@@ -5,7 +5,12 @@ from airflow.utils.dates import days_ago
 from airflow.providers.google.cloud.operators.bigquery import BigQueryInsertJobOperator
 
 # Define constants
-PROJECT_ID = "avd-databricks-demo"
+# PROJECT_ID = "avd-databricks-demo"
+# define the variables
+PROJECT_ID = "emerald-diagram-470705-d7"
+# REGION = "us-east1" ##Region where your Dataproc cluster is located
+# CLUSTER_NAME = "my-demo-cluster2"
+# COMPOSER_BUCKET = "us-central1-healthcare-demo-8cfad6d4-bucket" ## change this 
 LOCATION = "US"
 SQL_FILE_PATH_1 = "/home/airflow/gcs/data/BQ/bronze.sql"
 SQL_FILE_PATH_2 = "/home/airflow/gcs/data/BQ/silver.sql"

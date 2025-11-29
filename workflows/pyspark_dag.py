@@ -10,10 +10,10 @@ from airflow.providers.google.cloud.operators.dataproc import (
 )
 
 # define the variables
-PROJECT_ID = "avd-databricks-demo"
-REGION = "us-east1"
-CLUSTER_NAME = "my-demo-cluster"
-COMPOSER_BUCKET = "us-central1-demo-instance-a649b781-bucket" ## change this 
+PROJECT_ID = "emerald-diagram-470705-d7"
+REGION = "us-east1" ##Region where your Dataproc cluster is located
+CLUSTER_NAME = "my-demo-cluster2"
+COMPOSER_BUCKET = "us-central1-healthcare-demo-8cfad6d4-bucket" ## change this 
 
 GCS_JOB_FILE_1 = f"gs://{COMPOSER_BUCKET}/data/INGESTION/hospitalA_mysqlToLanding.py"
 PYSPARK_JOB_1 = {
